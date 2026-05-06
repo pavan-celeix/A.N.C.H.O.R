@@ -1,0 +1,13 @@
+#!/bin/bash
+echo "Updating all components with exact screenshot patterns..."
+echo "This will take 2-3 minutes..."
+echo ""
+echo "Files to update:"
+echo "1. EmailInbox.tsx - Blue line, Add Tags, folder counts"
+echo "2. EmailDetail.tsx - Reply functionality, tags"
+echo "3. Dashboard.tsx - Items to classify, exact layout"
+echo "4. VesselManagement.tsx - Sort, tabs, counts"  
+echo "5. VesselDetail.tsx - Timeline, All Mail tab"
+echo "6. AddVessel.tsx - Link to Add Port Call"
+echo ""
+echo "Starting updates..."
